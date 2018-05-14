@@ -8,7 +8,7 @@ Inventory Display: Extension Attributes (Not Used)
 Input Type: Script
 Script: See Below
 ```
-Script: Please copy the contents of the Initial Configuration Complete Check.sh file here
+Script: Please copy the contents of the [Initial Configuration Complete Check.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Initial%20Configuration%20Complete%20Check.sh) file here
 
 ## Step 2: Smart Groups
 
