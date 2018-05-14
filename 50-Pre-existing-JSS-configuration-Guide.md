@@ -1,3 +1,97 @@
 # Pre-existing JSS configuration Guide
 
-WIP
+## Step 1: Extension Attribute
+```
+Display Name: Initial Configuration Complete Check
+Data Type: String
+Inventory Display: Extension Attributes (Not Used)
+Input Type: Script
+Script: See Below
+```
+Script: Please copy the contents of the [Initial Configuration Complete Check.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Initial%20Configuration%20Complete%20Check.sh) file here
+
+## Step 2: Smart Groups
+
+```
+1. Display Name: Configuration Required
+        Criteria: Initial Configuration Complete Check, is not, true
+                  and, Last Enrollment, after (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
+2. Display Name: Configuration Complete
+        Criteria: Initial Configuration Complete Check, is, true
+                  and, Last Enrollment, after (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
+3. Display Name: Configuration not reported
+        Criteria: Initial Configuration Complete Check, is not, true
+                  and, Initial Configuration Complete Check, is not, false
+4. Display Name: Configuration Retroactive Complete
+        Criteria: Initial Configuration Complete Check, is, true
+                  and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
+5. Display Name: Configuration Retroactive Required
+        Criteria: Initial Configuration Complete Check, is, false
+                  and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
+
+```
+
+## Step 3: LaunchDaemon Installation Policy
+
+```
+Display Name: Initial Configuration LaunchDaemon
+Enabled: true
+Trigger: Network State Change, Enrollment Complete, Recurring Check-in, Custom
+Custom Event: InitialConfigLaunch (Not Used)
+Execution Frequency: Ongoing
+Packages: JAMFInitialConfig-1.0.pkg
+Scope: Configuration Required
+```
+## Step 4: InitialConfig Policy list setup
+
+In this section you will have ability to construct as many or as few policies you would like to execute once per machine. Please ensure they follow the settings below, any settings not defined below you are free to modify. It is recommended though to name your packages in a number followed by the package name to ensure they execute in the proper order.
+
+For example if you want SplashBuddy to install first you would have it's package name be "01 SplashBuddy" followed by the next package being named something like "02 Google Chrome".
+
+```
+Display Name: ## Package Name (Not Used)
+Category: Initial Configuration
+Trigger: Custom
+Custom Event: InitialConfig
+Execution Frequency: Once Per Computer
+```
+
+## Step 5: Configuration Receipt Policy
+
+```
+Display Name: 30 Initial Configuration Complete Receipt (Not Used)
+Category: Initial Configuration
+Trigger: Custom
+Custom Event: InitialConfig
+Execution Frequency: Once Per Computer
+Scripts: See Below 
+Maintenance: Update Inventory
+```
+
+Script: Please use the contents of the [Configuration Complete Receipt write.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Configuration%20Complete%20Receipt%20write.sh) file here. This should be added to your JSS as a script item.
+
+## Step 6: LaunchDaemon Unload and Removal Policy
+
+```
+Display Name: 90 Initial Configuration LaunchDaemon Removal (Not Used)
+Category: Initial Configuration
+Trigger: Recurring Check-in
+Execution Frequency: Once Per Computer
+Scripts: See Below 
+Scope: Configuration Complete
+```
+
+Script: Please use the contents of the [Initial Config LaunchDaemon removal.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Initial%20Configuration%20LaunchDeamon%20Removal.sh) file here. This should be added to your JSS as a script item.
+
+## Step 7: Retroactive Configuration Complete Receipt
+
+```
+Display Name: Retroactive Configuration Complete Receipt (Not Used)
+Trigger: Recurring Check-in
+Execution Frequency: Once Per Computer
+Scripts: See Below 
+Maintenance: Update Inventory
+Scope: Configuration Retroactive Required
+```
+
+Script: Please use the contents of the [Configuration Complete Receipt write.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Configuration%20Complete%20Receipt%20write.sh) file here. This should be added to your JSS as a script item.
