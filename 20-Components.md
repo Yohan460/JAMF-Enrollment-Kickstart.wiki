@@ -16,6 +16,10 @@ Retroactive Additions:
 
 * Retroactive Configuration Complete receipt write
 
+## Extension Attribute
+
+* Initial Configuration complete check
+
 ## SmartGroups
 
 * Configuration Required
