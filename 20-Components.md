@@ -12,14 +12,16 @@
 * Configuration Receipt writing policy
 * LaunchDaemon unload and removal
 
-Optional:
+Retroactive Additions:
+
+* Retroactive Configuration Complete receipt write
 
 ## SmartGroups
 
 * Configuration Required
 * Configuration Complete
 
-Optional:
+Retroactive Additions:
 
 * Configuration Retroactive Required
 * Configuration Retroactive Complete
