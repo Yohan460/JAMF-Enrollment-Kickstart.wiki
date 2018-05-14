@@ -16,15 +16,19 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
 1. Display Name: Configuration Required
         Criteria: Initial Configuration Complete Check, is not, true
                   and, Last Enrollment, after (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
+
 2. Display Name: Configuration Complete
         Criteria: Initial Configuration Complete Check, is, true
                   and, Last Enrollment, after (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
+
 3. Display Name: Configuration not reported
         Criteria: Initial Configuration Complete Check, is not, true
                   and, Initial Configuration Complete Check, is not, false
+
 4. Display Name: Configuration Retroactive Complete
         Criteria: Initial Configuration Complete Check, is, true
                   and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
+
 5. Display Name: Configuration Retroactive Required
         Criteria: Initial Configuration Complete Check, is, false
                   and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
