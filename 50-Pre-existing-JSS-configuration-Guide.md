@@ -42,9 +42,12 @@ Enabled: true
 Trigger: Network State Change, Enrollment Complete, Recurring Check-in, Custom
 Custom Event: InitialConfigLaunch (Not Used)
 Execution Frequency: Ongoing
-Packages: JAMFInitialConfig-1.0.pkg
+Packages: See Below
 Scope: Configuration Required
 ```
+
+Package: Download, Upload and Replicate out the most recent [JAMFInitialConfig Package](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/releases) for installation by this policy.
+
 ## Step 4: InitialConfig Policy list setup
 
 In this section you will have ability to construct as many or as few policies you would like to execute once per machine. Please ensure they follow the settings below, any settings not defined below you are free to modify. It is recommended though to name your packages in a number followed by the package name to ensure they execute in the proper order.
