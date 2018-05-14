@@ -1,5 +1,7 @@
 # New JSS configuration Guide
 
+This guide is for JSSs that have VERY few to no machines currently enrolled and configured. Basically JSSs that are still being configured for production. If you are implementing this on top of a production JSS please reference the [Pre-Existing JSS configuration Guide](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/wiki/50-Pre-existing-JSS-configuration-Guide).
+
 ## Step 1: Extension Attribute
 ```
 Display Name: Initial Configuration Complete Check
