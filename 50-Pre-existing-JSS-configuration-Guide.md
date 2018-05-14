@@ -28,7 +28,6 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
 5. Display Name: Configuration Retroactive Required
         Criteria: Initial Configuration Complete Check, is, false
                   and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
-
 ```
 
 ## Step 3: LaunchDaemon Installation Policy
@@ -66,6 +65,7 @@ Custom Event: InitialConfig
 Execution Frequency: Once Per Computer
 Scripts: See Below 
 Maintenance: Update Inventory
+Scope: All Computers
 ```
 
 Script: Please use the contents of the [Configuration Complete Receipt write.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Configuration%20Complete%20Receipt%20write.sh) file here. This should be added to your JSS as a script item.
