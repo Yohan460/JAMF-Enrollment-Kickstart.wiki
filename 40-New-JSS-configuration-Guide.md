@@ -14,5 +14,29 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
 
 ```
 1. Display Name: Configuration Required
-        Criteria: 
+        Criteria: WIP
+```
+
+## Step 3: LaunchDaemon Installation Policy
+
+```
+WIP
+```
+
+## Step 4: InitialConfig Policy list setup
+
+```
+WIP
+```
+
+## Step 5: Configuration Receipt Policy
+
+```
+WIP
+```
+
+## Step 6: LaunchDaemon Unload and Removal Policy
+
+```
+WIP
 ```
