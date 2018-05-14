@@ -17,6 +17,7 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
 ```
 1. Display Name: Configuration Required
         Criteria: Initial Configuration Complete Check, is not, true
+
 2. Display Name: Configuration Complete
         Criteria: Initial Configuration Complete Check, is, true
 ```
