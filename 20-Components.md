@@ -1,5 +1,9 @@
 # Components
 
+## Log File
+
+* /var/log/Initial_Configuration_Policy_Call.log
+
 ## Package Parts
 
 * LaunchDaemon
