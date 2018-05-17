@@ -57,7 +57,7 @@ Display Name: 30 Initial Configuration Complete Receipt (Not Used)
 Category: Initial Configuration
 Trigger: Custom
 Custom Event: InitialConfig
-Execution Frequency: Once Per Computer
+Execution Frequency: Ongoing
 Scripts: See Below 
 Maintenance: Update Inventory
 Scope: All Computers
