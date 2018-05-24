@@ -50,6 +50,8 @@ Custom Event: InitialConfig
 Execution Frequency: Once Per Computer
 ```
 
+Execution Frequency reason: The InitialConfig policy call could happen more then once before the LaunchDaemon gets unloaded and removed. Therefore to avoid multiple of the same installations from happening a `Once Per Computer` execution frequency must be set.
+
 ## Step 5: Configuration Receipt Policy
 
 ```
