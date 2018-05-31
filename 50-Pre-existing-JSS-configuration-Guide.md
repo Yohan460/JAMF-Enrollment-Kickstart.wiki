@@ -27,11 +27,11 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
 
 4. Display Name: Configuration Retroactive Complete
         Criteria: Initial Configuration Complete Check, is, true
-                  and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
+                  and, Last Enrollment, before (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
 
 5. Display Name: Configuration Retroactive Required
         Criteria: Initial Configuration Complete Check, is, false
-                  and, Last Enrollment, before (yyyy-mm-dd), Enter yesterdays date in yyyy-mm-dd format
+                  and, Last Enrollment, before (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
 ```
 
 ## Step 3: LaunchDaemon Installation Policy
