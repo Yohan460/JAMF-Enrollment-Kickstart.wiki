@@ -79,7 +79,7 @@ Scope: All Computers
 
 Script: Please use the contents of the [Configuration Complete Receipt write.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Configuration%20Complete%20Receipt%20write.sh) file here. This should be added to your JSS as a script item.
 
-Display Name Note: The display name can be changed if needed. If using a custom name for this policy you must ensure all other policies triggered by the `initialConfig` policy trigger fall alpha-numerically before this one.
+Display Name Note: The display name can be changed if needed. If using a custom name for this policy you must ensure all other policies triggered by the `InitialConfig` policy trigger fall alpha-numerically before this one.
 
 ## Step 6: LaunchDaemon Unload and Removal Policy
 
