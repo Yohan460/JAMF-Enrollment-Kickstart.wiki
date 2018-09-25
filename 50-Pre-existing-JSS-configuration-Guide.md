@@ -53,7 +53,7 @@ In this section you will have ability to construct as many or as few policies yo
 For example if you want SplashBuddy to install first you would have it's package name be "01 SplashBuddy" followed by the next package being named something like "02 Google Chrome".
 
 ```
-Display Name: ## Package Name (Can be changed)
+Display Name: ## Package Name
 Category: Initial Configuration
 Trigger: Custom
 Custom Event: InitialConfig
@@ -62,10 +62,12 @@ Execution Frequency: Once Per Computer
 
 Execution Frequency reason: The InitialConfig policy call could happen more then once before the LaunchDaemon gets unloaded and removed. Therefore to avoid multiple of the same installations from happening a `Once Per Computer` execution frequency must be set.
 
+Display Name Note: The display name can be changed if needed. If using a custom name you must ensure that the policy falls alphanumerically before your Configuration Receipt Policy.
+
 ## Step 5: Configuration Receipt Policy
 
 ```
-Display Name: 30 Initial Configuration Complete Receipt (Not Used)
+Display Name: 30 Initial Configuration Complete Receipt
 Category: Initial Configuration
 Trigger: Custom
 Custom Event: InitialConfig
@@ -77,10 +79,12 @@ Scope: All Computers
 
 Script: Please use the contents of the [Configuration Complete Receipt write.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Configuration%20Complete%20Receipt%20write.sh) file here. This should be added to your JSS as a script item.
 
+Display Name Note: The display name can be changed if needed. If using a custom name for this policy you must ensure all other policies triggered by the `initialConfig` policy trigger fall alpha-numerically before this one.
+
 ## Step 6: LaunchDaemon Unload and Removal Policy
 
 ```
-Display Name: 90 Initial Configuration LaunchDaemon Removal (Can be changed)
+Display Name: 90 Initial Configuration LaunchDaemon Removal
 Category: Initial Configuration
 Trigger: Recurring Check-in
 Execution Frequency: Once Per Computer
@@ -90,10 +94,12 @@ Scope: Configuration Complete
 
 Script: Please use the contents of the [Initial Config LaunchDaemon removal.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Initial%20Configuration%20LaunchDeamon%20Removal.sh) file here. This should be added to your JSS as a script item.
 
+Display Name Note: The display name can be changed if needed.
+
 ## Step 7: Retroactive Configuration Complete Receipt
 
 ```
-Display Name: Retroactive Configuration Complete Receipt (Can be changed)
+Display Name: Retroactive Configuration Complete Receipt
 Trigger: Recurring Check-in
 Execution Frequency: Once Per Computer
 Scripts: See Below 
@@ -102,3 +108,5 @@ Scope: Configuration Retroactive Required
 ```
 
 Script: Please use the contents of the [Configuration Complete Receipt write.sh](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/blob/master/Configuration%20Complete%20Receipt%20write.sh) file here. This should be added to your JSS as a script item.
+
+Display Name Note: The display name can be changed if needed.
