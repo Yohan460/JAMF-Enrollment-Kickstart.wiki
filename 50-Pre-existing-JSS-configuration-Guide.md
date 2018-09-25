@@ -33,6 +33,8 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
                   and, Last Enrollment, before (yyyy-mm-dd), Enter the current date in yyyy-mm-dd format
 ```
 
+Display Name Note: The display names for all the smart groups can be changed, BUT you will need to reflect that change in all the the smart group links in the polices defined below.
+
 ## Step 3: LaunchDaemon Installation Policy
 
 ```
@@ -45,6 +47,8 @@ Scope: Configuration Required
 ```
 
 Package: Download, Upload and Replicate out the most recent [JAMFInitialConfig Package](https://github.com/Yohan460/JAMF-Enrollment-Kickstart/releases) for installation by this policy.
+
+Execution Frequency reason: The installation policy is set to `ongoing` and not `once per computer` as a failed installation due to some unforeseen networking failure will not trigger a package re-installation. In general the `ongoing` setting might add some execution slowdown and repeat installs, but provides redundancy in the configuration process which is the goal of this process.
 
 ## Step 4: InitialConfig Policy list setup
 
