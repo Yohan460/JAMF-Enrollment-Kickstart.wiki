@@ -62,7 +62,7 @@ Execution Frequency: Once Per Computer
 
 Execution Frequency reason: The InitialConfig policy call could happen more then once before the LaunchDaemon gets unloaded and removed. Therefore to avoid multiple of the same installations from happening a `Once Per Computer` execution frequency must be set.
 
-Display Name Note: The display name can be changed if needed. If using a custom name you must ensure that the policy falls alphanumerically before your Configuration Receipt Policy.
+Display Name Note: The display name can be changed if needed. If using a custom name you must ensure that the policy falls alpha-numerically before your Configuration Receipt Policy.
 
 ## Step 5: Configuration Receipt Policy
 
