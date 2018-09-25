@@ -4,7 +4,6 @@
 ```
 Display Name: Initial Configuration Complete Check
 Data Type: String
-Inventory Display: Extension Attributes (Not Used)
 Input Type: Script
 Script: See Below
 ```
@@ -40,7 +39,6 @@ Script: Please copy the contents of the [Initial Configuration Complete Check.sh
 Display Name: Initial Configuration LaunchDaemon
 Enabled: true
 Trigger: Network State Change, Enrollment Complete, Recurring Check-in, Custom
-Custom Event: InitialConfigLaunch (Not Used)
 Execution Frequency: Ongoing
 Packages: See Below
 Scope: Configuration Required
@@ -55,7 +53,7 @@ In this section you will have ability to construct as many or as few policies yo
 For example if you want SplashBuddy to install first you would have it's package name be "01 SplashBuddy" followed by the next package being named something like "02 Google Chrome".
 
 ```
-Display Name: ## Package Name (Not Used)
+Display Name: ## Package Name (Can be changed)
 Category: Initial Configuration
 Trigger: Custom
 Custom Event: InitialConfig
@@ -82,7 +80,7 @@ Script: Please use the contents of the [Configuration Complete Receipt write.sh]
 ## Step 6: LaunchDaemon Unload and Removal Policy
 
 ```
-Display Name: 90 Initial Configuration LaunchDaemon Removal (Not Used)
+Display Name: 90 Initial Configuration LaunchDaemon Removal (Can be changed)
 Category: Initial Configuration
 Trigger: Recurring Check-in
 Execution Frequency: Once Per Computer
@@ -95,7 +93,7 @@ Script: Please use the contents of the [Initial Config LaunchDaemon removal.sh](
 ## Step 7: Retroactive Configuration Complete Receipt
 
 ```
-Display Name: Retroactive Configuration Complete Receipt (Not Used)
+Display Name: Retroactive Configuration Complete Receipt (Can be changed)
 Trigger: Recurring Check-in
 Execution Frequency: Once Per Computer
 Scripts: See Below 
