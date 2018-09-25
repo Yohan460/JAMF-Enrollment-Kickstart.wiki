@@ -2,4 +2,4 @@
 
 Table of contents is on the right ➡️➡️➡️
 
-If you have questions please submit an issue through Github or ask a question in the [#jamf-initial-config](https://macadmins.slack.com/messages/@U5YEE4DPD) channel on the [MacAdmins](macadmins.slack.com) Slack Workspace
+If you have questions please submit an issue through Github or ask a question in the [#jamf-initial-config](https://macadmins.slack.com/messages/CD0MPASBU/) channel on the [MacAdmins](macadmins.slack.com) Slack Workspace
