@@ -28,7 +28,7 @@ Display Name Note: The display names for all the smart groups can be changed, BU
 ```
 Display Name: Initial Configuration LaunchDaemon
 Enabled: true
-Trigger: Network State Change, Enrollment Complete, Recurring Check-in, Custom
+Trigger: Network State Change, Enrollment Complete, Recurring Check-in
 Execution Frequency: Ongoing
 Packages: See Below
 Scope: Configuration Required
